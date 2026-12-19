@@ -17,14 +17,16 @@ export type Project = {
 export const profile = {
   name: "Atticus Wong",
   firstName: "Atticus",
-  tagline: "CS Junior at UC Irvine",
+  tagline: "3rd year Computer Science major @ UC Irvine",
   email: "atticus1467@gmail.com",
   github: "https://github.com/atile4",
   linkedin: "https://linkedin.com/atticuswong4",
   resume: "/resume.pdf",
   about: [
-    "I’m a third-year computer science student who likes building **software that makes everyday tasks simpler**. I’m most interested in *backend systems*, cloud infrastructure, and tools for developers.",
-    "Outside of class I help run the campus coding club and contribute to open source.",
+    "Looks like you made your way here. Hi 👋",
+    "My name is **Atticus**, and I'm a 3rd year CS major at UC Irvine. I'm build full stack apps, end-to-end data pipelines, and backend services.",
+    "I also love learning new technologies, both modern and older tech. Right now, I'm learning about MCP's, Blockchain, as well as system design like databases and networks.",
+    "[Read more...](/aboutme)",
   ],
 };
 
@@ -34,6 +36,7 @@ export const experience: Experience[] = [
     role: "Full Stack Software Engineer Intern",
     org: "Uplifty AI",
     when: "May – Aug 2026",
+    logo: "/logos/uplifty_ai.jpg",
     bullets: [
       "Cut production errors by 20% by isolating dev, test, and production PostgreSQL environments for 40+ developers, using Migra and Flyway to keep them in parity.",
       "Built unit-testable backend logic (Predicate Store) for 4 school-ranking email triggers covering rank changes, baseline tracking, stability checks, and fire-cap windows.",
@@ -66,7 +69,7 @@ export const projects: Project[] = [
   {
     title: "AntAlmanac Planner",
     description:
-      "A course planning web app used by 30,000+ UC Irvine students, with course and professor search, class statistics, and reviews. Built with a 16-person team; client-side caching with Redux slices cut professor review API fetches by 15%.",
+      "A course planning web app used by 30,000+ UC Irvine students.",
     tech: [
       "Next.js",
       "TypeScript",
@@ -79,13 +82,13 @@ export const projects: Project[] = [
   {
     title: "Patient Management System",
     description:
-      "A Spring Boot system with microservices for patient records, billing, analytics, and auth behind an API gateway, communicating over gRPC and Kafka. All 5 services are containerized with Docker and tested against simulated AWS (ECS, EC2, VPC, MSK) using LocalStack.",
+      "A Spring Boot system with microservices for patient records, billing, analytics, and auth behind an API gateway.",
     tech: ["Java", "Spring Boot", "gRPC", "Kafka", "AWS"],
   },
   {
     title: "AnteaterAPI MCP",
     description:
-      "An MCP server wrapping AnteaterAPI with 11 tools for UCI course discovery, program requirements, AP credit, degree-progress simulation, and eligibility planning. Batched retrieval, fuzzy search, and filtered payloads cut token usage by 60%.",
+      "An MCP server wrapping AnteaterAPI with 11 tools for UCI course discovery, program requirements, AP credit, degree-progress simulation, and eligibility planning.",
     tech: ["Python", "MCPServer", "Pydantic", "RapidFuzz"],
   },
 ];
