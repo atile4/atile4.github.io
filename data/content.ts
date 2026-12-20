@@ -17,14 +17,14 @@ export type Project = {
 export const profile = {
   name: "Atticus Wong",
   firstName: "Atticus",
-  tagline: "3rd year Computer Science major @ UC Irvine",
+  tagline: "2nd year Computer Science major @ UC Irvine",
   email: "atticus1467@gmail.com",
   github: "https://github.com/atile4",
   linkedin: "https://linkedin.com/atticuswong4",
   resume: "/resume.pdf",
   about: [
     "Looks like you made your way here. Hi 👋",
-    "My name is **Atticus**, and I'm a 3rd year CS major at UC Irvine. I'm build full stack apps, end-to-end data pipelines, and backend services.",
+    "My name is **Atticus**, and I'm a 2nd year CS major at UC Irvine. I build full stack apps, end-to-end data pipelines, and backend services.",
     "I also love learning new technologies, both modern and older tech. Right now, I'm learning about MCP's, Blockchain, as well as system design like databases and networks.",
     "[Read more...](/aboutme)",
   ],
@@ -78,17 +78,55 @@ export const projects: Project[] = [
       "Drizzle ORM",
       "Redux",
     ],
+    href: "https://antalmanac.com/planner",
   },
   {
     title: "Patient Management System",
     description:
       "A Spring Boot system with microservices for patient records, billing, analytics, and auth behind an API gateway.",
     tech: ["Java", "Spring Boot", "gRPC", "Kafka", "AWS"],
+    href: "https://github.com/atile4/patient-management",
   },
   {
     title: "AnteaterAPI MCP",
     description:
       "An MCP server wrapping AnteaterAPI with 11 tools for UCI course discovery, program requirements, AP credit, degree-progress simulation, and eligibility planning.",
     tech: ["Python", "MCPServer", "Pydantic", "RapidFuzz"],
+    href: "https://github.com/atile4/anteater-api-mcp",
+  },
+  {
+    title: "Soccer Lineup Organizer",
+    description:
+      "A full-stack web app for youth soccer coaches to manage teams, players, and games while enforcing AYSO rulesets.",
+    tech: ["Next.js", "Tailwind CSS", "Supabase", "PostgreSQL"],
+    href: "https://github.com/atile4/soccer-lineup-organizer",
+  },
+  {
+    title: "WattTime",
+    description:
+      "A serverless AWS backend, built at the AWS Cloudhacks hackathon, that uses real-time weather data and the NVIDIA NIM API to recommend cost-effective times for homeowners to run high-energy appliances.",
+    tech: [
+      "Vite",
+      "AWS Lambda",
+      "Step Functions",
+      "DynamoDB",
+      "SES",
+      "NVIDIA NIM",
+    ],
+    href: "https://github.com/martintran23/zotwatt",
+  },
+  {
+    title: "El Niño Climate Data Analysis",
+    description:
+      "Exploratory analysis of 200,000 climate observations (1980–1996) with logistic regression classifiers predicting El Niño occurrences 3 and 6 months ahead.",
+    tech: ["Python", "Pandas", "Matplotlib", "Seaborn", "scikit-learn"],
+    href: "https://github.com/atile4/El_Nino_Analysis",
+  },
+  {
+    title: "ZotControl",
+    description:
+      "A real-time hand gesture recognition system, built at IrvineHacks, that turns hand movements into cursor, click, scroll, and zoom controls.",
+    tech: ["Python", "OpenCV", "MediaPipe"],
+    href: "https://github.com/atile4/gesture-detector",
   },
 ];
