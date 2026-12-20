@@ -25,8 +25,9 @@ export const profile = {
   about: [
     "Looks like you made your way here. Hi 👋",
     "My name is **Atticus**, and I'm a 2nd year CS major at UC Irvine. I build full stack apps, end-to-end data pipelines, and backend services.",
-    "I also love learning new technologies, both modern and older tech. Right now, I'm learning about MCP's, Blockchain, as well as system design like databases and networks.",
-    "[Read more...](/aboutme)",
+    "Currently, I'm part of UCI's [ICS Student Council](https://studentcouncil.ics.uci.edu/) working on [AntAlmanac Planner](https://antalmanac.com/planner). I'm also a part of [Google Developer Groups @ UCI](https://gdguci.vercel.app/) on the projects and outreach team.",
+    "I also love learning new technologies, both modern and old. Right now, I'm learning about MCP's, Blockchain, as well as system design like databases and networks.",
+    "[Read more!](/aboutme) (I know you wanna)",
   ],
 };
 
@@ -84,7 +85,7 @@ export const projects: Project[] = [
   {
     title: "Soccer Lineup Organizer",
     description:
-      "A full-stack web app for youth soccer coaches to manage teams, players, and games while enforcing AYSO rulesets.",
+      "A full-stack web app for soccer coaches to manage lineups with AYSO guidelines.",
     tech: ["Next.js", "Tailwind CSS", "Supabase", "PostgreSQL"],
     logo: "/logos/slo.png",
     href: "https://github.com/atile4/soccer-lineup-organizer",
@@ -118,17 +119,17 @@ export const projects: Project[] = [
     href: "https://github.com/martintran23/zotwatt",
   },
   {
-    title: "El Niño Climate Data Analysis",
-    description:
-      "Exploratory analysis of 200,000 climate observations (1980–1996) with logistic regression classifiers predicting El Niño occurrences 3 and 6 months ahead.",
-    tech: ["Python", "Pandas", "Matplotlib", "Seaborn", "scikit-learn"],
-    href: "https://github.com/atile4/El_Nino_Analysis",
-  },
-  {
     title: "ZotControl (IrvineHacks 2025)",
     description:
       "A real-time hand gesture recognition system, that turns hand movements into cursor, click, scroll, and zoom controls.",
     tech: ["Python", "OpenCV", "MediaPipe"],
     href: "https://github.com/atile4/gesture-detector",
+  },
+  {
+    title: "El Niño Climate Data Analysis",
+    description:
+      "Exploratory analysis of 200,000 climate observations (1980–1996) with logistic regression classifiers predicting El Niño occurrences 3 and 6 months ahead.",
+    tech: ["Python", "Pandas", "Matplotlib", "Seaborn", "scikit-learn"],
+    href: "https://github.com/atile4/El_Nino_Analysis",
   },
 ];

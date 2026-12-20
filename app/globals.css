@@ -43,8 +43,8 @@ h2::after{content:"";display:block;width:32px;height:3px;border-radius:3px;backg
 .links a:hover{background:var(--blue-soft);color:var(--blue)}
 .links svg{width:22px;height:22px}
 
-.box{background:var(--surface);border:1.5px solid var(--line);border-radius:0;padding:24px;box-shadow:3px 3px 0 var(--line)}
-.about p{margin:0 0 12px;max-width:none}.about p:last-child{margin:0}
+.box{background:var(--surface);border:1.5px solid var(--line);border-radius:0;padding:30px;box-shadow:3px 3px 0 var(--line)}
+.about p{margin:0 0 16px;max-width:none}.about p:last-child{margin:0}
 .about a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
 
 .tools{display:grid;gap:10px}
