@@ -1,12 +1,12 @@
 /* eslint-disable @next/next/no-img-element */
-export function Logo({ name, src }: { name: string; src?: string }) {
-  return <span className="logo">{src ? <img src={src} alt="" /> : name[0]}</span>;
+export function Logo({ src }: { src: string }) {
+  return <span className="logo"><img src={src} alt="" /></span>;
 }
 
-export function EntryHead({ title, sub, when, logo, name }: { title: string; sub?: string; when?: string; logo?: string; name: string }) {
+export function EntryHead({ title, sub, when, logo }: { title: string; sub?: string; when?: string; logo?: string }) {
   return (
-    <div className="entry-head">
-      <Logo name={name} src={logo} />
+    <div className={logo ? "entry-head" : "entry-head no-logo"}>
+      {logo && <Logo src={logo} />}
       <div><h3>{title}</h3>{sub && <div className="sub">{sub}</div>}</div>
       {when && <span className="when">{when}</span>}
     </div>

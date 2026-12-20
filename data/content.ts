@@ -20,7 +20,7 @@ export const profile = {
   tagline: "2nd year Computer Science major @ UC Irvine",
   email: "atticus1467@gmail.com",
   github: "https://github.com/atile4",
-  linkedin: "https://linkedin.com/atticuswong4",
+  linkedin: "https://www.linkedin.com/in/atticuswong4/",
   resume: "/resume.pdf",
   about: [
     "Looks like you made your way here. Hi 👋",
@@ -78,7 +78,16 @@ export const projects: Project[] = [
       "Drizzle ORM",
       "Redux",
     ],
+    logo: "/logos/antalmanac.png",
     href: "https://antalmanac.com/planner",
+  },
+  {
+    title: "Soccer Lineup Organizer",
+    description:
+      "A full-stack web app for youth soccer coaches to manage teams, players, and games while enforcing AYSO rulesets.",
+    tech: ["Next.js", "Tailwind CSS", "Supabase", "PostgreSQL"],
+    logo: "/logos/slo.png",
+    href: "https://github.com/atile4/soccer-lineup-organizer",
   },
   {
     title: "Patient Management System",
@@ -95,16 +104,9 @@ export const projects: Project[] = [
     href: "https://github.com/atile4/anteater-api-mcp",
   },
   {
-    title: "Soccer Lineup Organizer",
+    title: "WattTime (AWS Cloudhacks 2025)",
     description:
-      "A full-stack web app for youth soccer coaches to manage teams, players, and games while enforcing AYSO rulesets.",
-    tech: ["Next.js", "Tailwind CSS", "Supabase", "PostgreSQL"],
-    href: "https://github.com/atile4/soccer-lineup-organizer",
-  },
-  {
-    title: "WattTime",
-    description:
-      "A serverless AWS backend, built at the AWS Cloudhacks hackathon, that uses real-time weather data and the NVIDIA NIM API to recommend cost-effective times for homeowners to run high-energy appliances.",
+      "A serverless AWS backend, that uses real-time weather data and the NVIDIA NIM API to recommend cost-effective times for homeowners to run high-energy appliances.",
     tech: [
       "Vite",
       "AWS Lambda",
@@ -123,9 +125,9 @@ export const projects: Project[] = [
     href: "https://github.com/atile4/El_Nino_Analysis",
   },
   {
-    title: "ZotControl",
+    title: "ZotControl (IrvineHacks 2025)",
     description:
-      "A real-time hand gesture recognition system, built at IrvineHacks, that turns hand movements into cursor, click, scroll, and zoom controls.",
+      "A real-time hand gesture recognition system, that turns hand movements into cursor, click, scroll, and zoom controls.",
     tech: ["Python", "OpenCV", "MediaPipe"],
     href: "https://github.com/atile4/gesture-detector",
   },

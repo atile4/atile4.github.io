@@ -39,7 +39,7 @@ export default function Home() {
           <div className="stack">
             {experience.map((e) => (
               <article className="box" key={e.role + e.org}>
-                <EntryHead title={e.role} sub={e.org} when={e.when} logo={e.logo} name={e.org} />
+                <EntryHead title={e.role} sub={e.org} when={e.when} logo={e.logo} />
                 <ul>{e.bullets.map((b) => <li key={b}>{b}</li>)}</ul>
               </article>
             ))}
@@ -52,7 +52,7 @@ export default function Home() {
             {projects.map((p) => {
               const content = (
                 <>
-                  <EntryHead title={p.title} sub={p.when} logo={p.logo} name={p.title} />
+                  <EntryHead title={p.title} sub={p.when} logo={p.logo} />
                   <p>{p.description}</p>
                   <div className="pills">{p.tech.map((t) => <span key={t}>{t}</span>)}</div>
                 </>
