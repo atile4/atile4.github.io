@@ -39,7 +39,7 @@ export default function Home() {
           <div className="stack">
             {experience.map((e) => (
               <article className="box" key={e.role + e.org}>
-                <EntryHead title={e.role} sub={e.org} when={e.when} logo={e.logo} name={e.org} />
+                <EntryHead title={e.role} sub={e.org} when={e.when} logo={e.logo} />
                 <ul>{e.bullets.map((b) => <li key={b}>{b}</li>)}</ul>
               </article>
             ))}
@@ -49,13 +49,25 @@ export default function Home() {
         <section id="projects">
           <h2>Projects</h2>
           <div className="grid">
-            {projects.map((p) => (
-              <article className="box card" key={p.title}>
-                <EntryHead title={p.title} sub={p.when} logo={p.logo} name={p.title} />
-                <p>{p.description}</p>
-                <div className="pills">{p.tech.map((t) => <span key={t}>{t}</span>)}</div>
-              </article>
-            ))}
+            {projects.map((p) => {
+              const content = (
+                <>
+                  <EntryHead title={p.title} sub={p.when} logo={p.logo} />
+                  <p>{p.description}</p>
+                  <div className="pills">{p.tech.map((t) => <span key={t}>{t}</span>)}</div>
+                </>
+              );
+
+              return p.href ? (
+                <a className="box card" key={p.title} href={p.href} target="_blank" rel="noopener noreferrer">
+                  {content}
+                </a>
+              ) : (
+                <article className="box card" key={p.title}>
+                  {content}
+                </article>
+              );
+            })}
           </div>
         </section>
 

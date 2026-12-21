@@ -17,14 +17,17 @@ export type Project = {
 export const profile = {
   name: "Atticus Wong",
   firstName: "Atticus",
-  tagline: "CS Junior at UC Irvine",
+  tagline: "2nd year Computer Science major @ UC Irvine",
   email: "atticus1467@gmail.com",
   github: "https://github.com/atile4",
-  linkedin: "https://linkedin.com/atticuswong4",
+  linkedin: "https://www.linkedin.com/in/atticuswong4/",
   resume: "/resume.pdf",
   about: [
-    "I’m a third-year computer science student who likes building **software that makes everyday tasks simpler**. I’m most interested in *backend systems*, cloud infrastructure, and tools for developers.",
-    "Outside of class I help run the campus coding club and contribute to open source.",
+    "Looks like you made your way here. Hi 👋",
+    "My name is **Atticus**, and I'm a 2nd year CS major at UC Irvine. I build full stack apps, end-to-end data pipelines, and backend services.",
+    "Currently, I'm part of UCI's [ICS Student Council](https://studentcouncil.ics.uci.edu/) working on [AntAlmanac Planner](https://antalmanac.com/planner). I'm also a part of [Google Developer Groups @ UCI](https://gdguci.vercel.app/) on the projects and outreach team.",
+    "I also love learning new technologies, both modern and old. Right now, I'm learning about MCP's, Blockchain, as well as system design like databases and networks.",
+    "[Read more!](/aboutme) (I know you wanna)",
   ],
 };
 
@@ -34,6 +37,7 @@ export const experience: Experience[] = [
     role: "Full Stack Software Engineer Intern",
     org: "Uplifty AI",
     when: "May – Aug 2026",
+    logo: "/logos/uplifty_ai.jpg",
     bullets: [
       "Cut production errors by 20% by isolating dev, test, and production PostgreSQL environments for 40+ developers, using Migra and Flyway to keep them in parity.",
       "Built unit-testable backend logic (Predicate Store) for 4 school-ranking email triggers covering rank changes, baseline tracking, stability checks, and fire-cap windows.",
@@ -66,7 +70,7 @@ export const projects: Project[] = [
   {
     title: "AntAlmanac Planner",
     description:
-      "A course planning web app used by 30,000+ UC Irvine students, with course and professor search, class statistics, and reviews. Built with a 16-person team; client-side caching with Redux slices cut professor review API fetches by 15%.",
+      "A course planning web app used by 30,000+ UC Irvine students.",
     tech: [
       "Next.js",
       "TypeScript",
@@ -75,17 +79,57 @@ export const projects: Project[] = [
       "Drizzle ORM",
       "Redux",
     ],
+    logo: "/logos/antalmanac.png",
+    href: "https://antalmanac.com/planner",
+  },
+  {
+    title: "Soccer Lineup Organizer",
+    description:
+      "A full-stack web app for soccer coaches to manage lineups with AYSO guidelines.",
+    tech: ["Next.js", "Tailwind CSS", "Supabase", "PostgreSQL"],
+    logo: "/logos/slo.png",
+    href: "https://github.com/atile4/soccer-lineup-organizer",
   },
   {
     title: "Patient Management System",
     description:
-      "A Spring Boot system with microservices for patient records, billing, analytics, and auth behind an API gateway, communicating over gRPC and Kafka. All 5 services are containerized with Docker and tested against simulated AWS (ECS, EC2, VPC, MSK) using LocalStack.",
+      "A Spring Boot system with microservices for patient records, billing, analytics, and auth behind an API gateway.",
     tech: ["Java", "Spring Boot", "gRPC", "Kafka", "AWS"],
+    href: "https://github.com/atile4/patient-management",
   },
   {
     title: "AnteaterAPI MCP",
     description:
-      "An MCP server wrapping AnteaterAPI with 11 tools for UCI course discovery, program requirements, AP credit, degree-progress simulation, and eligibility planning. Batched retrieval, fuzzy search, and filtered payloads cut token usage by 60%.",
+      "An MCP server wrapping AnteaterAPI with 11 tools for UCI course discovery, program requirements, AP credit, degree-progress simulation, and eligibility planning.",
     tech: ["Python", "MCPServer", "Pydantic", "RapidFuzz"],
+    href: "https://github.com/atile4/anteater-api-mcp",
+  },
+  {
+    title: "WattTime (AWS Cloudhacks 2025)",
+    description:
+      "A serverless AWS backend, that uses real-time weather data and the NVIDIA NIM API to recommend cost-effective times for homeowners to run high-energy appliances.",
+    tech: [
+      "Vite",
+      "AWS Lambda",
+      "Step Functions",
+      "DynamoDB",
+      "SES",
+      "NVIDIA NIM",
+    ],
+    href: "https://github.com/martintran23/zotwatt",
+  },
+  {
+    title: "ZotControl (IrvineHacks 2025)",
+    description:
+      "A real-time hand gesture recognition system, that turns hand movements into cursor, click, scroll, and zoom controls.",
+    tech: ["Python", "OpenCV", "MediaPipe"],
+    href: "https://github.com/atile4/gesture-detector",
+  },
+  {
+    title: "El Niño Climate Data Analysis",
+    description:
+      "Exploratory analysis of 200,000 climate observations (1980–1996) with logistic regression classifiers predicting El Niño occurrences 3 and 6 months ahead.",
+    tech: ["Python", "Pandas", "Matplotlib", "Seaborn", "scikit-learn"],
+    href: "https://github.com/atile4/El_Nino_Analysis",
   },
 ];

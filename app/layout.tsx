@@ -6,7 +6,7 @@ import "./globals.css";
 const font = Figtree({ subsets: ["latin"], variable: "--font" });
 
 export const metadata: Metadata = {
-  title: "Atticus Wong – Portfolio",
+  title: "Atticus Wong – Website",
   description:
     "Computer science student portfolio: experience, projects, and tools.",
   icons: {
