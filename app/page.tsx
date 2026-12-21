@@ -20,7 +20,9 @@ export default function Home() {
           <p className="subtitle">{profile.tagline}</p>
           <div className="links">
             {links.map(({ href, label, Icon }) => (
-              <a key={label} href={href} aria-label={label} title={label}><Icon /></a>
+              <a key={label} href={href} aria-label={label} title={label}>
+                <Icon />
+              </a>
             ))}
           </div>
         </section>
@@ -28,19 +30,34 @@ export default function Home() {
         <section id="about">
           <h2>Hi, I’m {profile.firstName}</h2>
           <div className="box about">
-            {profile.about.map((p, i) => <p key={i}><Rich text={p} /></p>)}
+            {profile.about.map((p, i) => (
+              <p key={i}>
+                <Rich text={p} />
+              </p>
+            ))}
           </div>
         </section>
 
-        <section id="tools"><ToolsMarquee /></section>
+        <section id="tools">
+          <ToolsMarquee />
+        </section>
 
         <section id="experience">
           <h2>Experience</h2>
           <div className="stack">
             {experience.map((e) => (
               <article className="box" key={e.role + e.org}>
-                <EntryHead title={e.role} sub={e.org} when={e.when} logo={e.logo} />
-                <ul>{e.bullets.map((b) => <li key={b}>{b}</li>)}</ul>
+                <EntryHead
+                  title={e.role}
+                  sub={e.org}
+                  when={e.when}
+                  logo={e.logo}
+                />
+                <ul>
+                  {e.bullets.map((b) => (
+                    <li key={b}>{b}</li>
+                  ))}
+                </ul>
               </article>
             ))}
           </div>
@@ -54,12 +71,22 @@ export default function Home() {
                 <>
                   <EntryHead title={p.title} sub={p.when} logo={p.logo} />
                   <p>{p.description}</p>
-                  <div className="pills">{p.tech.map((t) => <span key={t}>{t}</span>)}</div>
+                  <div className="pills">
+                    {p.tech.map((t) => (
+                      <span key={t}>{t}</span>
+                    ))}
+                  </div>
                 </>
               );
 
               return p.href ? (
-                <a className="box card" key={p.title} href={p.href} target="_blank" rel="noopener noreferrer">
+                <a
+                  className="box card"
+                  key={p.title}
+                  href={p.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   {content}
                 </a>
               ) : (
@@ -71,7 +98,9 @@ export default function Home() {
           </div>
         </section>
 
-        <footer>© {new Date().getFullYear()} {profile.name}</footer>
+        <footer>
+          © {new Date().getFullYear()} {profile.name}
+        </footer>
       </main>
     </>
   );
