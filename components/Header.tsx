@@ -49,10 +49,14 @@ export default function Header() {
 
   return (
     <>
+      <a
+        className="profile-link"
+        href={pathname === "/" ? "#top" : "/"}
+        aria-label="Homepage"
+      >
+        <img src="/profile_icon.png" alt="" />
+      </a>
       <header className={`topbar${away ? " away" : ""}`}>
-        <a className="profile-link" href="/" aria-label="Homepage">
-          <img src="/profile_icon.png" alt="" />
-        </a>
         <nav>
           {contents.map(([href, label]) => (
             <a key={href} href={href}>
