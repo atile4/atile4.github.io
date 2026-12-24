@@ -27,11 +27,16 @@ export const profile = {
     "My name is **Atticus**, and I'm a 2nd year CS major at UC Irvine. I build full stack apps, end-to-end data pipelines, and backend services.",
     "Currently, I'm part of UCI's [ICS Student Council](https://studentcouncil.ics.uci.edu/) working on [AntAlmanac Planner](https://antalmanac.com/planner). I'm also a part of [Google Developer Groups @ UCI](https://gdguci.vercel.app/) on the projects and outreach team.",
     "I also love learning new technologies, both modern and old. Right now, I'm learning about MCP's, Blockchain, as well as system design like databases and networks.",
-    "[Read more!](/aboutme) (I know you wanna)",
+  ],
+  extendedAbout: [
+    "Looks like you made your way here. Hi 👋",
+    "My name is **Atticus**, and I'm a 2nd year CS major at UC Irvine. I build full stack apps, end-to-end data pipelines, and backend services.",
+    "Currently, I'm part of UCI's [ICS Student Council](https://studentcouncil.ics.uci.edu/) working on [AntAlmanac Planner](https://antalmanac.com/planner), a course-planning app used by more than 30,000 UCI students. I'm also on the projects and outreach team for [Google Developer Groups @ UCI](https://gdguci.vercel.app/).",
+    "My projects and experience have taken me across several areas of software engineering, from building web apps and backend services to working with data pipelines, OCR, and retrieval-augmented generation. I enjoy taking a problem from its user-facing needs through the systems and infrastructure that make a solution work.",
+    "I also love learning new technologies, both modern and old. Right now, I'm learning about MCPs and blockchain, as well as system design topics like databases and networks.",
   ],
 };
 
-// `logo` is optional: put an image in /public/logos and use "/logos/yourfile.png".
 export const experience: Experience[] = [
   {
     role: "Full Stack Software Engineer Intern",
@@ -100,9 +105,15 @@ export const projects: Project[] = [
   {
     title: "AnteaterAPI MCP",
     description:
-      "An MCP server wrapping AnteaterAPI with 11 tools for UCI course discovery, program requirements, AP credit, degree-progress simulation, and eligibility planning.",
+      "An MCP server wrapping AnteaterAPI with tools for course discovery, program requirements, AP credit, degree-progress simulation, and eligibility planning.",
     tech: ["Python", "MCPServer", "Pydantic", "RapidFuzz"],
     href: "https://github.com/atile4/anteater-api-mcp",
+  },
+  {
+    title: "SQLite Clone",
+    description: "Simple implementation of SQLite built from scratch",
+    tech: ["C", "RSpec"],
+    href: "https://github.com/atile4/sqlite-clone",
   },
   {
     title: "WattTime (AWS Cloudhacks 2025)",

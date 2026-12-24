@@ -28,7 +28,7 @@ export default function Home() {
         </section>
 
         <section id="about">
-          <h2>Hi, I’m {profile.firstName}</h2>
+          <h2>Hi, I&apos;m {profile.firstName}</h2>
           <div className="box about">
             {profile.about.map((p, i) => (
               <p key={i}>
@@ -36,6 +36,9 @@ export default function Home() {
               </p>
             ))}
           </div>
+          <a className="view-all" href="/about">
+            Read more →
+          </a>
         </section>
 
         <section id="tools">
@@ -66,7 +69,7 @@ export default function Home() {
         <section id="projects">
           <h2>Projects</h2>
           <div className="grid">
-            {projects.map((p) => {
+            {projects.slice(0, 4).map((p) => {
               const content = (
                 <>
                   <EntryHead title={p.title} sub={p.when} logo={p.logo} />
@@ -96,6 +99,9 @@ export default function Home() {
               );
             })}
           </div>
+          <a className="view-all" href="/projects">
+            More →
+          </a>
         </section>
 
         <footer>
