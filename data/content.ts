@@ -105,7 +105,7 @@ export const projects: Project[] = [
   {
     title: "AnteaterAPI MCP",
     description:
-      "An MCP server wrapping AnteaterAPI with tools for course discovery, program requirements, AP credit, degree-progress simulation, and eligibility planning.",
+      "An MCP server wrapping AnteaterAPI with tools for course planning and discovery help",
     tech: ["Python", "MCPServer", "Pydantic", "RapidFuzz"],
     href: "https://github.com/atile4/anteater-api-mcp",
   },
@@ -114,6 +114,13 @@ export const projects: Project[] = [
     description: "Simple implementation of SQLite built from scratch",
     tech: ["C", "RSpec"],
     href: "https://github.com/atile4/sqlite-clone",
+  },
+  {
+    title: "Crypto Pipeline",
+    description:
+      "Pipeline that ingests and filters crypto data from Coinbase for analysis",
+    tech: ["Java, Kafka, Spring Boot", "PostgreSQL", "Websocket"],
+    href: "https://github.com/atile4/crypto-pipeline",
   },
   {
     title: "WattTime (AWS Cloudhacks 2025)",
@@ -139,7 +146,7 @@ export const projects: Project[] = [
   {
     title: "El Niño Climate Data Analysis",
     description:
-      "Exploratory analysis of 200,000 climate observations (1980–1996) with logistic regression classifiers predicting El Niño occurrences 3 and 6 months ahead.",
+      "Exploratory analysis of 200,000 climate observations (1980–1996) with logistic regression classifiers predicting El Niño occurrences.",
     tech: ["Python", "Pandas", "Matplotlib", "Seaborn", "scikit-learn"],
     href: "https://github.com/atile4/El_Nino_Analysis",
   },
